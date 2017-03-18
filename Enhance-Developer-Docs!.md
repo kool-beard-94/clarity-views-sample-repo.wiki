@@ -2,7 +2,7 @@ Diagrams can be embedded into existing developer Wiki's to provide technical ins
 
 ![Clarity Views Diagram](https://api.clarityviews.io/v1/github/kool-beard-94/clarity-views-sample-repo?branch=master&file=kool-beard-94-clarity-views-sample-repo-5311bac/decorator/src/main/java/com/iluwatar/decorator/SimpleTroll.java)
 
-## Intent
+## Decorator Design Pattern
 Attach additional responsibilities to an object dynamically.
 Decorators provide a flexible alternative to subclassing for extending
 functionality.
